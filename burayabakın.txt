@@ -1,0 +1,21 @@
+--- PROJE DOSYALARI ---
+1. main.py        -> Sistemin arka plan simülasyonu ve sınıflar.
+2. blockchain.py  -> Blok zinciri yapısı ve veri bütünlüğü kontrolü.
+3. zta.py         -> Zero-Trust mimarisi (PDP/PEP) karar mekanizması.
+4. encryption.py  -> AES-256-GCM şifreleme modülü.
+5. dashboard.py   -> Streamlit tabanlı görsel kontrol paneli (Frontend).
+6. satcom_logs.csv -> Sistem loglarının tutulduğu veritabanı dosyası.
+
+--- KURULUM ---
+pip install cryptography pandas matplotlib streamlit plotly ayrı ayrı kurun bunları çalıştırmak için
+
+--- ÇALIŞTIRMA ---
+Projeyi görsel arayüz ile başlatmak için:
+önce dosya konumunu cd ile gösterin
+streamlit run dashboard.py
+ÖRNEK:  
+PS C:\Users\aliak> cd "C:\Users\aliak\OneDrive\Masaüstü\iss projesi"
+PS C:\Users\aliak\OneDrive\Masaüstü\iss projesi> streamlit run dashboard.py
+
+--- NOTLAR ---
+Tüm işlemler anlık olarak Blockchain'e kaydedilmekte ve "Live Ledger" sekmesinde görülüyo.
